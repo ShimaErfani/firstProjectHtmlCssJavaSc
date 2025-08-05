@@ -1,0 +1,42 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ .contactUs
+ {
+    display: grid;
+    grid-template-areas: 
+    "address form"
+    "map form"
+    "icon form"
+    ;
+    grid-template-columns: 70fr 30fr;
+ }
+
+ @media(max-width:576px){
+.contactUs .map{
+    display: none;
+}
+ }
+ .contactUs .icon{
+    grid-area: icon;
+    background-color: aquamarine;
+ }
+
+  .contactUs .address{
+    grid-area: address;
+    background-color: blue;
+ }
+
+
+  .contactUs .map{
+    grid-area: map;
+    background-color: blueviolet;
+ }
+
+  .contactUs .form{
+    grid-area: form;
+    background-color: lightcoral;
+ }
+

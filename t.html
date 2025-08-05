@@ -1,0 +1,171 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coffee Shop</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      .zoom-hover {
+        transition: transform 0.3s ease;
+      }
+      .zoom-hover:hover {
+        transform: scale(1.05);
+        cursor: pointer;
+      }
+    </style>
+  </head> -->
+  <!-- <body style="background-color: beige"> -->
+    <!-- سبد خرید در بالا -->
+    <div class="container mt-3 d-flex justify-content-end">
+      <button id="cart-btn" class="btn btn-outline-dark position-relative">
+        🛒
+        <span id="cart-count" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+          0
+        </span>
+      </button>
+    </div>
+
+    <!-- نمایش محتوای سبد خرید -->
+    <div id="cart-modal" class="container mt-3 d-none">
+      <h4>Your Basket</h4>
+      <ul id="cart-items" class="list-group mb-2"></ul>
+      <h5 id="cart-total" class="fw-bold">Total: $0</h5>
+      <button id="clear-cart" class="btn btn-warning mt-2">🗑️ Clear Basket</button>
+    </div>
+
+    <!-- فروشگاه -->
+    <!-- <div id="root"></div> -->
+
+    <script>
+    //   const PRODUCTS = [
+    //     { id: 1, title: "product01", price: 100, description: "product01 description", image: "https://picsum.photos/200/300?img=1" },
+    //     { id: 2, title: "product02", price: 200, description: "product02 description", image: "https://picsum.photos/200/300?img=2" },
+    //     { id: 3, title: "product03", price: 300, description: "product03 description", image: "https://picsum.photos/200/300?img=3" },
+    //     { id: 4, title: "product04", price: 400, description: "product04 description", image: "https://picsum.photos/200/300?img=4" },
+    //     { id: 5, title: "product05", price: 500, description: "product05 description", image: "https://picsum.photos/200/300?img=5" },
+    //     { id: 6, title: "product06", price: 600, description: "product06 description", image: "https://picsum.photos/200/300?img=6" },
+    //   ];
+
+    //   const root = document.getElementById("root");
+    //   root.className = "container";
+
+    //   const row = document.createElement("div");
+    //   row.classList.add("row", "mt-2");
+    //   root.appendChild(row);
+    //   const col = document.createElement("div");
+    //   col.className = "col text-center fw-bold p-2";
+    //   col.innerHTML = "COFFEE SHOP";
+    //   row.appendChild(col);
+
+    //   const row1 = document.createElement("div");
+    //   row1.classList.add("row", "mt-2", "justify-content-center");
+    //   root.appendChild(row1);
+
+      let addToBasket = JSON.parse(localStorage.getItem("basket")) || [];
+
+      function saveToStorage() {
+        localStorage.setItem("basket", JSON.stringify(addToBasket));
+      }
+
+      function updateCartUI() {
+        const cartCount = document.getElementById("cart-count");
+        const cartItems = document.getElementById("cart-items");
+        const cartTotal = document.getElementById("cart-total");
+        const cartModal = document.getElementById("cart-modal");
+
+        cartCount.textContent = addToBasket.length;
+        cartItems.innerHTML = "";
+
+        let total = 0;
+
+        addToBasket.forEach((productId, index) => {
+          const product = PRODUCTS.find((p) => p.id === productId);
+          const li = document.createElement("li");
+          li.className = "list-group-item d-flex justify-content-between align-items-center";
+          li.innerHTML = `
+            ${product.title} - $${product.price}
+            <button class="btn btn-sm btn-danger">Remove</button>
+          `;
+
+          li.querySelector("button").addEventListener("click", () => {
+            addToBasket.splice(index, 1);
+            saveToStorage();
+            updateCartUI();
+          });
+
+          cartItems.appendChild(li);
+          total += product.price;
+        });
+
+        cartTotal.textContent = `Total: $${total}`;
+        cartModal.classList.remove("d-none");
+      }
+
+      document.getElementById("cart-btn").addEventListener("click", () => {
+        document.getElementById("cart-modal").classList.toggle("d-none");
+      });
+
+      document.getElementById("clear-cart").addEventListener("click", () => {
+        const confirmClear = confirm("Are you sure you want to clear the basket?");
+        if (confirmClear) {
+          addToBasket = [];
+          saveToStorage();
+          updateCartUI();
+        }
+      });
+
+    //   for (let i = 0; i < PRODUCTS.length; i++) {
+    //     const col1 = document.createElement("div");
+    //     col1.className = "col col-md-3 border m-2 text-center p-2";
+
+    //     const heading = document.createElement("h3");
+    //     heading.innerHTML = PRODUCTS[i].title;
+    //     col1.appendChild(heading);
+
+    //     const image = document.createElement("img");
+    //     image.src = PRODUCTS[i].image;
+    //     image.className = "img-fluid zoom-hover m-2";
+    //     col1.appendChild(image);
+
+    //     const description = document.createElement("h5");
+    //     description.innerHTML = PRODUCTS[i].description;
+    //     description.className = "mt-2";
+    //     col1.appendChild(description);
+
+    //     const price = document.createElement("h6");
+    //     price.innerHTML = `Price: $${PRODUCTS[i].price}`;
+    //     col1.appendChild(price);
+
+    //     const addButton = document.createElement("button");
+    //     addButton.className = "btn btn-success m-1";
+    //     addButton.innerHTML = "Add to Cart";
+    //     col1.appendChild(addButton);
+
+        addButton.addEventListener("click", () => {
+          addToBasket.push(PRODUCTS[i].id);
+          saveToStorage();
+          updateCartUI();
+        });
+
+    //     const removeButton = document.createElement("button");
+    //     removeButton.className = "btn btn-danger m-1";
+    //     removeButton.innerHTML = "Remove Product";
+    //     col1.appendChild(removeButton);
+
+    //     removeButton.addEventListener("click", () => {
+    //       const result = confirm("Are you sure you want to remove this product from page?");
+    //       if (result) col1.remove();
+    //     });
+
+    //     row1.appendChild(col1);
+    //   }
+
+      // نمایش اولیه سبد خرید
+      updateCartUI();
+    </script>
+  </body>
+</html>

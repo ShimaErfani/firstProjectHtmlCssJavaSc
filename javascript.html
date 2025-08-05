@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      h1 {
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>تاریخ و ساعت امروز</h1>
+    <h3>Time & Date is:</h3>
+    <p id="time"></p>
+
+
+    <a href="./javascriptpractice.html" target="_blank">javascript Practice</a>
+    <script>
+      const date = new Date();
+      document.getElementById("time").innerHTML = date;
+
+      const firstName = prompt("نام خود را وارد نمایید");
+      const lastName = prompt("نام خانوادگی خود را وارد نمایید");
+      const fullName = firstName + " " + lastName;
+      console.log(fullName);
+
+      const car = {
+        color: "red",
+        model: "bmw",
+        year: 2010,
+
+        start() {
+          console.log(`${this.model} started`);
+        },
+        drive() {
+          console.log(`${this.model} is driving`);
+        },
+        stop() {
+          console.log(`${this.model} stopped`);
+        },
+      };
+      console.log(car.model);
+      car.start();
+      car.drive();
+      car.stop();
+      car.color = "yellow";
+      car.newItem = "newValue";
+      console.log(car);
+
+      function sayHello() {
+        console.log("----------");
+        console.log("Hello, World!");
+        console.log("----------");
+      }
+
+      sayHello();
+      function sayMessage(text)
+      {
+        console.log(text);
+      }
+
+      sayMessage("how do you do?");
+      sayMessage("I'm fine, thank you");
+
+
+      function sum(n,m){
+
+        const result=n+m;
+        return result;
+      }
+
+      function average(a,b)
+      {
+        const avg=sum(a,b)/2;
+        return avg;
+      }
+      console.log(average(6,8));
+
+
+      const person = {
+        firstName: "shima",
+        lastName: "erfani",
+        birthYear: 1996,
+        age() {
+          console.log(
+            `${this.firstName} is ${new Date().getFullYear() - this.birthYear} years old.`
+          );
+        },
+      };
+      person.age();
+
+
+      const students=["shima","elmira","sara"];
+  delete students[0];
+    console.log(students);
+
+
+
+
+function show(m)
+{
+  console.log(m);
+}
+function minus(n){
+   console.log(n.min)
+}
+
+    function calculator(a,b,callBak)
+    {
+      const result={
+        sum:a+b,
+      mul:a*b,
+      div:a/b,
+      min:a-b
+      }
+      
+      callBak(result);
+    }
+
+    calculator(20,10,show);
+    calculator(30,10,minus);
+
+
+    </script>
+  </body>
+</html>

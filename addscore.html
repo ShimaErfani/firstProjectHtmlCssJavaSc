@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/css/bootstrap.min.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container p-5">
+      <div class="row">
+        <div class="col text-center">
+          <p>محاسبه معدل</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-6 input-group">
+          <input
+            type="text"
+            id="input1"
+            class="form-control"
+            placeholder="Enter your score"
+          />
+          <button onclick="addScore()">AddScore</button>
+          <button onclick="Average()">Average</button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+
+    const scores=[];
+      function addScore()
+      {
+       const score = Number(document.getElementById("input1").value);
+       if  (!isNaN(score) && score>=0 && score<=20) {
+        scores.push(score);
+       } else {
+        alert ('عدد باید بین 0تا 20 باشد ')
+       }
+       
+       console.log(scores);
+      }
+
+      let avg=0;
+      function Average(){
+        let sum = 0;
+        for (let i = 0; i < scores.length; i++) {
+          sum += scores[i];
+          avg=sum/scores.length;
+      }
+      console.log(avg);
+    }
+    </script>
+  </body>
+</html>

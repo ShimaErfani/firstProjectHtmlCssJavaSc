@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>فروشگاه اینترنتی دیجی کالا</title>
+    <link rel="icon" href="./assets/media/favicon.png">
+    <style>
+        * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Vazirmatn";
+}
+
+header headerbanner img {
+  width: 100vw;
+}
+header .logo-searchbar {
+  display: flex;
+  justify-content: space-between;
+}
+#logo {
+  margin-top: 10px;
+  margin-right: 30px;
+  flex-grow: 1;
+}
+header #searchbar {
+  flex-grow: 8;
+  padding: 10px;
+}
+
+#login {
+  flex-grow: 2.75;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#login .loginborder {
+  border: 1px solid gray;
+  border-radius: 10px;
+  color: black;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#login .loginborder a {
+  text-decoration: none;
+  color: black;
+}
+#login .loginborder a:hover {
+  color: red;
+}
+#shop {
+  flex-grow: 0.25;
+  display: flex;
+  align-items: center;
+}
+.logo-searchbar #searchbar {
+  display: flex;
+}
+.logo-searchbar #searchbar svg {
+  background-color: lightgray;
+  width: 20px;
+  height: 43px;
+}
+.logo-searchbar #searchbar input {
+  background-color: lightgray;
+  width: 600px;
+  height: 44px;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.contactus {
+  padding: 20px;
+  position: fixed;
+  left: 0;
+  bottom: 0;
+}
+
+header .menu-row {
+  display: flex;
+  
+  justify-content: space-between;
+  margin-top: 30px;
+}
+header .menu-row .menuitem {
+  display: flex;
+  flex-grow: 10;
+  list-style-type: none;
+}
+header .menuitem li a {
+  padding: 10px;
+  text-decoration-line: none;
+  color: black;
+}
+header .menuitem li a:hover {
+  color: red;
+}
+
+header .menu-row .location{
+  border: 1px solid rgb(246, 218, 207);
+  height: 30px;
+  width: 30px;
+  flex-grow: 2;
+  background-color: rgb(246, 218, 207);
+  margin-left: 10px;
+}
+
+
+
+.endheader {
+  text-shadow: 0cap;
+  margin-top: 20px;
+  color: lightgray;
+}
+
+/* swiper */
+.swiper-container {
+  justify-content: center;
+  display: flex;
+}
+.swiper-wrapper {
+  width: 80%;
+  justify-content: center;
+  display: flex;
+  flex-direction: row;
+  overflow: hidden;
+  overflow-x: scroll;
+}
+.swiper-slide {
+  text-align: center;
+}
+.swiper-slide img {
+  border-radius: 50%;
+  border: 3px solid #ad73e8;
+  margin: 10px 10px;
+  padding: 2px;
+  cursor: pointer;
+}
+
+/* slider */
+
+.slider {
+  display: flex;
+  margin-top: 10px;
+}
+
+
+
+
+/* digiitem */
+.digiitem-container{
+  justify-content: center;
+  display: flex;
+  margin-top: 20px;
+}
+ .digiitem-container .digiitem-wrapper
+ {
+  width: 80%;
+  justify-content: space-between;
+  justify-items: center;
+  display: flex;
+  flex-direction: row;
+  overflow: hidden;
+  
+ }
+ .digiitem-container .digiitem-wrapper .digiitem-item img{
+  width: 80px;
+  height: 80px;
+ }
+
+ .digiitem-container .digiitem-wrapper .digiitem-item .digiitem-item-text
+ {
+  text-align: center;
+ }
+
+ /* product */
+ .product-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ }
+ .product-container .product-wrapper{
+  width: 80%;
+  display: flex;
+  justify-content: center;
+  background-color: red;
+  overflow: hidden;
+ }
+
+ .product-container .product-item img{
+  border: 1px solid white;
+ }
+ .product-container .product-item .product-item-text{
+  text-align: center;
+ }
+
+    </style>
+  </head>
+  <body>
+    <header>
+      <headerbanner>
+        <a href="https://tapsi.ir/">
+          <img src="./assets/media/advergiftapsi.gif" />
+        </a>
+      </headerbanner>
+
+      <div class="logo-searchbar">
+        <div id="logo">
+          <a href="#">
+            <img src="./assets/media/logo.svg" />
+          </a>
+        </div>
+
+        <div id="searchbar">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="30" fill="currentColor" class="bi bi-search" viewBox="0 0 16 10">
+            <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/>
+          </svg>
+          <input  type="text" placeholder="   جستجو" />
+        </div>
+
+        <div id="login">
+          <a href="#">
+            <img width="30px" height="30px" src="./assets/media/bell.svg" />
+          </a>
+          &nbsp;&nbsp;&nbsp;
+          <div class="loginborder">
+            <a href="#"> ثبت نام </a>&nbsp; | &nbsp;<a href="#">ورود</a>
+          </div>
+        </div>
+        <div id="shop">
+          <a href="#">
+            <img width="30px" height="30px" src="./assets/media/cart3.svg" />
+          </a>
+        </div>
+      </div>
+
+      <div class="menu-row">
+        <div class="menuitem">
+          <li>
+            <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-list" viewBox="0 0 16 10">
+              <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"/>
+            </svg>دسته بندی کالاها &nbsp;&nbsp;</a>
+            |
+          </li>
+          <li>
+            <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-percent" viewBox="0 0 16 10">
+              <path d="M13.442 2.558a.625.625 0 0 1 0 .884l-10 10a.625.625 0 1 1-.884-.884l10-10a.625.625 0 0 1 .884 0M4.5 6a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m0 1a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5m7 6a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m0 1a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/>
+            </svg>شگفت انگیزها</a
+            >
+          </li>
+          <li><a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-basket2-fill" viewBox="0 0 16 10">
+            <path d="M5.929 1.757a.5.5 0 1 0-.858-.514L2.217 6H.5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h.623l1.844 6.456A.75.75 0 0 0 3.69 15h8.622a.75.75 0 0 0 .722-.544L14.877 8h.623a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5h-1.717L10.93 1.243a.5.5 0 1 0-.858.514L12.617 6H3.383zM4 10a1 1 0 0 1 2 0v2a1 1 0 1 1-2 0zm3 0a1 1 0 0 1 2 0v2a1 1 0 1 1-2 0zm4-1a1 1 0 0 1 1 1v2a1 1 0 1 1-2 0v-2a1 1 0 0 1 1-1"/>
+          </svg>سوپرمارکت</a></li>
+          <li><a href="#">طلای دیجیتال </a></li>
+          <li><a href="#">پرفروش ترین ها </a></li>
+          <li><a href="#">خرید کالای کار کرده </a></li>
+          <li><a href="#">سوالی دارید؟ </a></li>
+          <li><a href="#">در دیجی کالا بفروشید!</a></li>
+        </div>
+        <div class="location">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="darkorange" class="bi bi-geo-alt" viewBox="0 0 16 16">
+            <path d="M12.166 8.94c-.524 1.062-1.234 2.12-1.96 3.07A32 32 0 0 1 8 14.58a32 32 0 0 1-2.206-2.57c-.726-.95-1.436-2.008-1.96-3.07C3.304 7.867 3 6.862 3 6a5 5 0 0 1 10 0c0 .862-.305 1.867-.834 2.94M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10"/>
+            <path d="M8 8a2 2 0 1 1 0-4 2 2 0 0 1 0 4m0 1a3 3 0 1 0 0-6 3 3 0 0 0 0 6"/>
+          </svg>
+          <input  type="text" placeholder="   شهر خود را انتخاب کنید" >
+        </div>
+      </div>
+    </header>
+
+    <hr class="endheader">
+    <!--  swiper  -->
+    <div class="swiper-container">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="./assets/media/img1.jpg">
+          <div class="swiper-slide-text">عکس اول</div>
+        </div>
+        <div class="swiper-slide">
+          <img src="./assets/media/img1.jpg">
+          <div class="swiper-slide-text">عکس اول</div>
+        </div>
+          <div class="swiper-slide">
+            <img src="./assets/media/img1.jpg">
+            <div class="swiper-slide-text">عکس اول</div>
+          </div>
+          <div class="swiper-slide">
+            <img src="./assets/media/img1.jpg">
+            <div class="swiper-slide-text">عکس اول</div>
+          </div>
+          <div class="swiper-slide">
+            <img src="./assets/media/img1.jpg">
+            <div class="swiper-slide-text">عکس اول</div>
+          </div>
+          <div class="swiper-slide">
+            <img src="./assets/media/img1.jpg">
+            <div class="swiper-slide-text">عکس اول</div>
+          </div>
+          <div class="swiper-slide">
+            <img src="./assets/media/img1.jpg">
+            <div class="swiper-slide-text">عکس اول</div>
+          </div>
+          <div class="swiper-slide">
+            <img src="./assets/media/img1.jpg">
+            <div class="swiper-slide-text">عکس اول</div>
+          </div>
+          <div class="swiper-slide">
+            <img src="./assets/media/img1.jpg">
+            <div class="swiper-slide-text">عکس اول</div>
+          </div>
+          <div class="swiper-slide">
+            <img src="./assets/media/img1.jpg">
+            <div class="swiper-slide-text">عکس اول</div>
+          </div>
+          <div class="swiper-slide">
+            <img src="./assets/media/img1.jpg">
+            <div class="swiper-slide-text">عکس اول</div>
+          </div>
+          <div class="swiper-slide">
+            <img src="./assets/media/img1.jpg">
+            <div class="swiper-slide-text">عکس اول</div>
+          </div>
+          <div class="swiper-slide">
+            <img src="./assets/media/img1.jpg">
+            <div class="swiper-slide-text">عکس اول</div>
+          </div>
+          <div class="swiper-slide">
+            <img src="./assets/media/img1.jpg">
+            <div class="swiper-slide-text">عکس اول</div>
+          </div>
+          <div class="swiper-slide">
+            <img src="./assets/media/img1.jpg">
+            <div class="swiper-slide-text">عکس اول</div>
+          </div>
+          <div class="swiper-slide">
+            <img src="./assets/media/img1.jpg">
+            <div class="swiper-slide-text">عکس اول</div>
+          </div>
+      </div>
+    </div>
+        <!--slider  -->
+        <div class="slider">
+          <div class="slider-item">
+            <img src="./assets/media/slider.gif" width="100%">
+          </div>
+        </div>
+        
+<!-- digiitem -->
+<div class="digiitem-container">
+  <div class="digiitem-wrapper">
+    <div class="digiitem-item">
+      <img src="./assets/media/img2.png">
+      <div class="digiitem-item-text">عکس اول</div>
+    </div>
+    <div class="digiitem-item">
+      <img src="./assets/media/img3.png">
+      <div class="digiitem-item-text">عکس دوم</div>
+    </div>
+    <div class="digiitem-item">
+      <img src="./assets/media/img4.png">
+      <div class="digiitem-item-text">عکس سوم</div>
+    </div>
+    <div class="digiitem-item">
+      <img src="./assets/media/img5.png">
+      <div class="digiitem-item-text">عکس چهارم</div>
+    </div>
+    <div class="digiitem-item">
+      <img src="./assets/media/img2.png">
+      <div class="digiitem-item-text">عکس پنجم</div>
+    </div>
+    <div class="digiitem-item">
+      <img src="./assets/media/img3.png">
+      <div class="digiitem-item-text">عکس ششم</div>
+    </div>
+  </div>
+</div>
+
+<!-- product -->
+<div class="product-container">
+  <div class="product-wrapper">
+  <div class="product-item">
+    <img src="./assets/media/img1.jpg">
+    <p class="product-item-text">پد پاک‌کننده آرایشی</p>
+  </div>
+</div>
+</div>
+    <!-- -------whatsapp-------- -->
+    <section class="contactus">
+      <a href="https://wa.me/989120151125" target="_blank"
+        ><img src="./assets/media/icons8-whatsapp.svg" alt="chat with us" />
+      </a>
+    </section>
+
+
+    <!-- -------goftino-------- -->
+    <script type="text/javascript">
+      !(function () {
+        var i = "6Aq9qH",
+          a = window,
+          d = document;
+        function g() {
+          var g = d.createElement("script"),
+            s = "https://www.goftino.com/widget/" + i,
+            l = localStorage.getItem("goftino_" + i);
+          (g.async = !0), (g.src = l ? s + "?o=" + l : s);
+          d.getElementsByTagName("head")[0].appendChild(g);
+        }
+        "complete" === d.readyState
+          ? g()
+          : a.attachEvent
+          ? a.attachEvent("onload", g)
+          : a.addEventListener("load", g, !1);
+      })();
+    </script>
+  </body>
+</html>

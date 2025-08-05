@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .position{
+        background-color: aqua;
+        position: absolute;
+        padding: 4px;
+        margin: 10px 0 0 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="my-div"></div>
+
+    <script>
+      // Get the div element
+      const myDiv = document.getElementsByClassName("my-div")[0];
+      myDiv.classList.add("position");
+
+      document.addEventListener("mousemove", getPosition);
+
+      function getPosition(mouseover) {
+        console.log(mouseover);
+        myDiv.innerHTML = `${mouseover.clientX}px,${mouseover.clientY}px`;
+        myDiv.style.top=mouseover.clientY +"px";
+        myDiv.style.left=mouseover.clientX +"px";
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            display: none;
+        }
+        @media (max-width:575px) {
+            .xs h1{
+                display: block;
+            }
+        }
+        @media (min-width:576px) and (max-width:767px) {
+            .sm h1{
+                display: block;
+            }
+        }
+        @media (min-width:768px) and (max-width:991px) {
+            .md h1{
+                display: block;
+            }
+        }
+
+        @media (min-width:992px) and (max-width:1199px) {
+            .lg h1{
+                display: block;
+            }
+        }
+        @media (min-width:1200px) and (max-width:1399px) {
+            .xl h1{
+                display: block;
+            }
+        }
+        @media (min-width:1400px) {
+            .xxl h1{
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+
+
+    <div class="xs"><h1>Extra Small</h1></div>
+    <div class="sm"><h1>Small</h1></div>
+    <div class="md"><h1>Medium</h1></div>
+    <div class="lg"><h1>Large</h1></div>
+    <div class="xl"><h1>Extra Large</h1></div>
+    <div class="xxl"><h1>Extra Extra Large</h1></div>
+</body>
+</html>

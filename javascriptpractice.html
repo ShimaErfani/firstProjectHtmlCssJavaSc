@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/css/bootstrap.min.css">
+    <title>Document</title>
+</head>
+<body>
+  
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container">
+    <a class="navbar-brand" href="./javascriptpractice.html"><img src="./assets/images/javascript.svg"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="./addscore.html" target="">AddScore</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="./mouseMove.html" target="">MouseMove</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="./product.html" target="">Product</a>
+        </li>
+        
+      </ul>
+      
+    </div>
+  </div>
+</nav>
+<!-- تاریخ و ساعت امروز -->
+   <h1 class="text-center">سلام <span id="hello"></span></h1>
+  
+    <p id="time"></p>
+
+<script>
+  
+      const date = new Date();
+      document.getElementById("time").innerHTML = date;
+
+      if (date.getHours() > 6 && date.getHours() < 12) {
+        document.getElementById("hello").innerHTML = "صبح بخیر";
+      }else if (date.getHours() < 18) {
+      document.getElementById("hello").innerHTML = "عصر بخیر";
+      }else {
+document.getElementById("hello").innerHTML = "شب بخیر";
+      }
+</script>
+  
+   
+
+</body>
+</html>

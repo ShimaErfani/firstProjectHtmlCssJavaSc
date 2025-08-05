@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+      }
+      .row {
+        display: flex;
+        flex-wrap: wrap;
+      }
+      img {
+        width: 100%;
+        border-radius: 10%;
+      }
+      .column {
+        border: 1px solid black;
+        flex-basis: 25%;
+      }
+
+      @media (max-width: 576px) {
+        .row {
+          flex-direction: column;
+        }
+      }
+      @media (min-width: 577px) and (max-width:768px) {
+        .column {
+          flex-basis: 50%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="row">
+      <div class="column">
+        <img src="./assets/images/menu.jpg" />
+        <img src="./assets/images/menu4.jpg" />
+        <img src="./assets/images/menu2.jpg" />
+        <img src="./assets/images/menu3.jpg" />
+        <img src="./assets/images/love.jpg" />
+        <img src="./assets/images/banner-1-1360x605.jpg" />
+        <img src="./assets/images/hot.jpeg" />
+        <img src="./assets/images/banner-2-1-1360x605.jpg" />
+      </div>
+      <div class="column">
+        <img src="./assets/images/menu4.jpg" />
+        <img src="./assets/images/love.jpg" />
+        <img src="./assets/images/menu2.jpg" />
+        <img src="./assets/images/banner-2-1-1360x605.jpg" />
+        <img src="./assets/images/hot.jpeg" />
+        <img src="./assets/images/menu.jpg" />
+        <img src="./assets/images/menu3.jpg" />
+        <img src="./assets/images/banner-1-1360x605.jpg" />
+      </div>
+      <div class="column">
+        <img src="./assets/images/banner-1-1360x605.jpg" />
+        <img src="./assets/images/menu3.jpg" />
+        <img src="./assets/images/menu4.jpg" />
+        <img src="./assets/images/menu2.jpg" />
+        <img src="./assets/images/menu.jpg" />
+        <img src="./assets/images/love.jpg" />
+        <img src="./assets/images/banner-2-1-1360x605.jpg" />
+        <img src="./assets/images/hot.jpeg" />
+      </div>
+      <div class="column">
+        <img src="./assets/images/menu4.jpg" />
+        <img src="./assets/images/menu2.jpg" />
+        <img src="./assets/images/banner-1-1360x605.jpg" />
+        <img src="./assets/images/menu3.jpg" />
+        <img src="./assets/images/love.jpg" />
+        <img src="./assets/images/banner-2-1-1360x605.jpg" />
+        <img src="./assets/images/menu.jpg" />
+        <img src="./assets/images/hot.jpeg" />
+      </div>
+    </div>
+  </body>
+</html>
